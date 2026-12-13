@@ -1,0 +1,1 @@
+ini gajadi dikumpulin(ga keburu)
